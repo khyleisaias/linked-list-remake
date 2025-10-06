@@ -1,0 +1,5 @@
+rule main
+    command = g++ $in -o $out
+    description = Building the main file...
+
+build main.exe : main main.cpp
